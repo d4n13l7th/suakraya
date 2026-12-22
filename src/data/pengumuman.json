@@ -1,0 +1,30 @@
+[
+  {
+    "id": "p4",
+    "judul": "Penyaluran bantuan tahap IV dibuka",
+    "isi": "Penerima diharapkan membawa KTP dan KK asli ke kantor gampong pada jam layanan.",
+    "tanggal": "2026-12-18",
+    "kategori": "Bansos"
+  },
+  {
+    "id": "p3",
+    "judul": "Gotong royong membersihkan saluran air",
+    "isi": "Warga berkumpul di meunasah pukul 07.30 WIB. Mohon membawa cangkul atau sekop.",
+    "tanggal": "2026-12-14",
+    "kategori": "Kegiatan"
+  },
+  {
+    "id": "p2",
+    "judul": "Layanan surat keterangan usaha",
+    "isi": "Pengajuan kini bisa dimulai lewat WhatsApp kantor gampong, lalu surat diambil di kantor.",
+    "tanggal": "2026-12-08",
+    "kategori": "Layanan"
+  },
+  {
+    "id": "p1",
+    "judul": "Musyawarah gampong tahun anggaran 2027",
+    "isi": "Musyawarah diadakan di balai gampong. Semua warga diundang menyampaikan usulan.",
+    "tanggal": "2026-11-29",
+    "kategori": "Kegiatan"
+  }
+]

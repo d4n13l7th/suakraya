@@ -1,0 +1,35 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getGampong } from '../lib/data';
+
+interface Props {
+  judul?: string;
+  deskripsi?: string;
+}
+
+const g = getGampong();
+const { judul, deskripsi = `Informasi dan layanan ${g.nama}, ${g.kecamatan}, ${g.kabupaten}.` } = Astro.props;
+const judulHalaman = judul ? `${judul} - ${g.nama}` : g.nama;
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{judulHalaman}</title>
+    <meta name="description" content={deskripsi} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="lompat" href="#isi">Lompat ke isi halaman</a>
+    <Header />
+    <main id="isi">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

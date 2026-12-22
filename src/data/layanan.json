@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sku",
+    "nama": "Surat Keterangan Usaha",
+    "syarat": ["Fotokopi KTP", "Fotokopi KK", "Foto tempat usaha"],
+    "estimasi": "1 hari kerja"
+  },
+  {
+    "id": "skd",
+    "nama": "Surat Keterangan Domisili",
+    "syarat": ["Fotokopi KTP", "Fotokopi KK"],
+    "estimasi": "1 hari kerja"
+  },
+  {
+    "id": "sktm",
+    "nama": "Surat Keterangan Tidak Mampu",
+    "syarat": ["Fotokopi KTP", "Fotokopi KK", "Surat pengantar kepala dusun"],
+    "estimasi": "2 hari kerja"
+  }
+]

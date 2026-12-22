@@ -1,0 +1,107 @@
+:root {
+  --latar: #ffffff;
+  --latar-lembut: #eef4f7;
+  --teks: #1b1f23;
+  --teks-redup: #4a5560;
+  --garis: #c3cfd7;
+  --biru: #0b5c7a;
+  --biru-gelap: #084760;
+  --wa: #14804a;
+  --wa-gelap: #0f6639;
+  --fokus: #b45309;
+  --lebar-baca: 42rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--latar);
+  color: var(--teks);
+  line-height: 1.6;
+}
+
+a { color: var(--biru); text-underline-offset: 0.15em; }
+a:hover { color: var(--biru-gelap); }
+
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+
+.lompat {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  background: var(--teks);
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 0.4rem;
+}
+.lompat:focus { top: 0.5rem; }
+
+.wrap { max-width: var(--lebar-baca); margin: 0 auto; padding: 0 1rem; }
+
+/* Header */
+.site-header { background: var(--biru); color: #fff; }
+.site-header .wrap { padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { display: block; color: #fff; text-decoration: none; }
+.brand-nama { display: block; font-size: 1.35rem; font-weight: 700; line-height: 1.2; }
+.brand-lokasi { display: block; font-size: 0.9rem; opacity: 0.92; }
+.site-header nav ul { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.site-header nav a {
+  display: inline-block;
+  padding: 0.5rem 0.85rem;
+  min-height: 2.75rem;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 0.4rem;
+  text-decoration: none;
+}
+.site-header nav a[aria-current="page"] { background: #fff; color: var(--biru-gelap); font-weight: 700; }
+
+/* Konten */
+main { padding: 1.5rem 0 2.5rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.4rem; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2rem 0 0.8rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
+p { margin: 0 0 0.8rem; }
+
+.daftar-pengumuman { list-style: none; margin: 0; padding: 0; }
+.pengumuman { padding: 0.9rem 0 0.9rem 1rem; border-left: 4px solid var(--biru); margin-bottom: 0.9rem; background: var(--latar-lembut); }
+.pengumuman .meta { font-size: 0.9rem; color: var(--teks-redup); margin: 0 0 0.3rem; }
+.pengumuman p:last-child { margin-bottom: 0; }
+
+.jam { width: 100%; border-collapse: collapse; }
+.jam th, .jam td { text-align: left; padding: 0.6rem 0.4rem; border-bottom: 1px solid var(--garis); }
+.jam th { font-weight: 600; width: 50%; }
+
+.tombol {
+  display: inline-block;
+  min-height: 3rem;
+  padding: 0.75rem 1.3rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+  background: var(--wa);
+}
+.tombol:hover { background: var(--wa-gelap); color: #fff; }
+
+.pintasan { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.pintasan a {
+  display: block;
+  padding: 1rem;
+  border: 2px solid var(--biru);
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Footer */
+.site-footer { background: var(--latar-lembut); border-top: 1px solid var(--garis); padding: 1.5rem 0; font-size: 0.9rem; color: var(--teks-redup); }
+.site-footer p { margin: 0 0 0.4rem; }
+
+@media (min-width: 40rem) {
+  .pintasan { grid-template-columns: repeat(2, 1fr); }
+}

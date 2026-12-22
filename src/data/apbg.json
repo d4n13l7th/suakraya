@@ -1,0 +1,16 @@
+[
+  {
+    "tahun": 2026,
+    "pendapatan": { "anggaran": 1200000000, "realisasi": 1050000000 },
+    "belanja": [
+      { "bidang": "Penyelenggaraan pemerintahan", "anggaran": 400000000, "realisasi": 350000000 },
+      { "bidang": "Pelaksanaan pembangunan", "anggaran": 450000000, "realisasi": 380000000 },
+      { "bidang": "Pembinaan kemasyarakatan", "anggaran": 150000000, "realisasi": 120000000 },
+      { "bidang": "Pemberdayaan masyarakat", "anggaran": 150000000, "realisasi": 110000000 },
+      { "bidang": "Penanggulangan bencana dan darurat", "anggaran": 50000000, "realisasi": 20000000 }
+    ],
+    "dokumen": [
+      { "nama": "APBG 2026 (contoh, belum ada berkas)", "url": "" }
+    ]
+  }
+]

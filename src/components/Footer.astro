@@ -1,0 +1,13 @@
+---
+import { getGampong, formatTanggal } from '../lib/data';
+
+const g = getGampong();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>{g.nama}</strong>, {g.kecamatan}, {g.kabupaten}</p>
+    <p>{g.alamatKantor}</p>
+    <p>Pengelola situs: <a href={`mailto:${g.emailAdmin}`}>{g.emailAdmin}</a></p>
+    <p>Terakhir diperbarui: {formatTanggal(g.diperbarui)}</p>
+  </div>
+</footer>

@@ -1,0 +1,26 @@
+---
+import { getGampong } from '../lib/data';
+
+const g = getGampong();
+const menu = g.menu.filter((m) => m.siap);
+const { pathname } = Astro.url;
+---
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="brand-nama">{g.nama}</span>
+      <span class="brand-lokasi">{g.kecamatan}, {g.kabupaten}</span>
+    </a>
+    {menu.length > 1 && (
+      <nav aria-label="Menu utama">
+        <ul>
+          {menu.map((m) => (
+            <li>
+              <a href={m.href} aria-current={pathname === m.href ? 'page' : undefined}>{m.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </div>
+</header>

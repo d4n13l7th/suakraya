@@ -1,0 +1,11 @@
+{
+  "program": [
+    { "id": "pkh", "nama": "Program Keluarga Harapan (contoh)", "periode": "Tahap IV 2026" },
+    { "id": "bpnt", "nama": "Bantuan Pangan (contoh)", "periode": "Tahap IV 2026" }
+  ],
+  "penerima": [
+    { "programId": "pkh", "nama": "Contoh Penerima Satu", "nikTersamar": "110***********01", "status": "Sudah disalurkan" },
+    { "programId": "pkh", "nama": "Contoh Penerima Dua", "nikTersamar": "110***********02", "status": "Belum disalurkan" },
+    { "programId": "bpnt", "nama": "Contoh Penerima Tiga", "nikTersamar": "110***********03", "status": "Sudah disalurkan" }
+  ]
+}

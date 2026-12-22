@@ -1,0 +1,23 @@
+{
+  "nama": "Gampong Suak Raya",
+  "kecamatan": "Kecamatan Johan Pahlawan",
+  "kabupaten": "Kabupaten Aceh Barat",
+  "alamatKantor": "Kantor Keuchik Gampong Suak Raya, Kec. Johan Pahlawan, Kab. Aceh Barat",
+  "whatsapp": "6281234567890",
+  "emailAdmin": "admin@suakraya.example",
+  "jamLayanan": [
+    { "hari": "Senin sampai Kamis", "jam": "08.00 - 15.00 WIB" },
+    { "hari": "Jumat", "jam": "08.00 - 11.30 WIB" },
+    { "hari": "Sabtu dan Minggu", "jam": "Tutup" }
+  ],
+  "diperbarui": "2026-12-22",
+  "menu": [
+    { "label": "Beranda", "href": "/", "siap": true },
+    { "label": "Layanan", "href": "/layanan/", "siap": false },
+    { "label": "Bansos", "href": "/bansos/", "siap": false },
+    { "label": "APBG", "href": "/apbg/", "siap": false },
+    { "label": "Pengaduan", "href": "/pengaduan/", "siap": false },
+    { "label": "UMKM", "href": "/umkm/", "siap": false },
+    { "label": "Profil", "href": "/profil/", "siap": false }
+  ]
+}

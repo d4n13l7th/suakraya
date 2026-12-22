@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { getGampong, getPengumuman, formatTanggal, linkWhatsApp } from '../lib/data';
+
+const g = getGampong();
+const pengumuman = getPengumuman(3);
+const pintasan = g.menu.filter((m) => m.siap && m.href !== '/');
+const linkWa = linkWhatsApp(g.whatsapp, `Assalamualaikum, saya warga ${g.nama}. Saya ingin bertanya.`);
+---
+<Base>
+  <h1>Selamat datang di {g.nama}</h1>
+  <p>Informasi dan layanan kantor gampong untuk warga.</p>
+
+  <h2>Pengumuman terbaru</h2>
+  <ul class="daftar-pengumuman">
+    {pengumuman.map((p) => (
+      <li class="pengumuman">
+        <p class="meta">{formatTanggal(p.tanggal)}, {p.kategori}</p>
+        <h3>{p.judul}</h3>
+        <p>{p.isi}</p>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Jam layanan kantor</h2>
+  <table class="jam">
+    <tbody>
+      {g.jamLayanan.map((j) => (
+        <tr>
+          <th scope="row">{j.hari}</th>
+          <td>{j.jam}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>Hubungi kantor gampong</h2>
+  <p>{g.alamatKantor}</p>
+  <p><a class="tombol" href={linkWa} rel="noopener">Chat WhatsApp kantor gampong</a></p>
+
+  {pintasan.length > 0 && (
+    <>
+      <h2>Layanan</h2>
+      <ul class="pintasan">
+        {pintasan.map((m) => (
+          <li><a href={m.href}>{m.label}</a></li>
+        ))}
+      </ul>
+    </>
+  )}
+</Base>

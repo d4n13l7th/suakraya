@@ -1,0 +1,26 @@
+[
+  {
+    "id": "u1",
+    "nama": "Keripik Pisang Contoh",
+    "harga": 15000,
+    "satuan": "bungkus",
+    "penjual": "Ibu Contoh A",
+    "whatsapp": "6281200000001"
+  },
+  {
+    "id": "u2",
+    "nama": "Kopi Bubuk Contoh",
+    "harga": 40000,
+    "satuan": "250 gram",
+    "penjual": "Bapak Contoh B",
+    "whatsapp": "6281200000002"
+  },
+  {
+    "id": "u3",
+    "nama": "Ikan Asin Contoh",
+    "harga": 30000,
+    "satuan": "kilogram",
+    "penjual": "Ibu Contoh C",
+    "whatsapp": "6281200000003"
+  }
+]
