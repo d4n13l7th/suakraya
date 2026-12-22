@@ -1,0 +1,16 @@
+# dependensi dan hasil build
+node_modules/
+dist/
+.astro/
+
+# berkas lingkungan dan rahasia
+.env
+.env.*
+
+# DATA ASLI WARGA: jangan pernah di-commit ke repo publik
+src/data/asli/
+
+# sampah sistem
+.DS_Store
+Thumbs.db
+*.log
